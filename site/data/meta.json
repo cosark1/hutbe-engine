@@ -24,7 +24,7 @@
    69,
    64,
    59,
-   57,
+   58,
    57,
    46,
    41,
@@ -334,7 +334,7 @@
     4,
     5,
     4,
-    2,
+    3,
     8,
     4,
     1,
@@ -4678,7 +4678,7 @@
  "top_hadis_kaynak": [
   {
    "name": "Tirmizî",
-   "count": 222
+   "count": 223
   },
   {
    "name": "Buhârî",
@@ -5024,6 +5024,25 @@
    "Kur'an-ı Kerim": 0
   },
   {
+   "keyword": "güzel ahlak",
+   "total": 22,
+   "Toplumsal Dayanışma, Merhamet ve Kardeşlik": 1,
+   "İman, Tevhid ve Ahiret": 5,
+   "Ramazan, Oruç ve Bayramlar": 1,
+   "Ahlak, Erdem ve Söz": 8,
+   "İbadet ve Kulluk": 0,
+   "Aile, Çocuk ve Nesil": 1,
+   "Kandiller, Muharrem ve Mübarek Geceler": 2,
+   "Vatan, Millet ve Tarih": 0,
+   "Ekonomik Hayat: Kazanç, Zekat ve İsraf": 0,
+   "Sabır, Tevekkül ve Manevi Olgunluk": 1,
+   "İslam Coğrafyası ve Küresel Meseleler": 0,
+   "Afet, Kriz ve Sağlık": 0,
+   "Peygamberimiz ve Ashab": 3,
+   "Eğitim, Teknoloji, Çevre ve Toplumsal Değişim": 0,
+   "Kur'an-ı Kerim": 0
+  },
+  {
    "keyword": "vatan sevgisi",
    "total": 21,
    "Toplumsal Dayanışma, Merhamet ve Kardeşlik": 1,
@@ -5100,25 +5119,6 @@
    "Kur'an-ı Kerim": 0
   },
   {
-   "keyword": "güzel ahlak",
-   "total": 21,
-   "Toplumsal Dayanışma, Merhamet ve Kardeşlik": 1,
-   "İman, Tevhid ve Ahiret": 5,
-   "Ramazan, Oruç ve Bayramlar": 1,
-   "Ahlak, Erdem ve Söz": 8,
-   "İbadet ve Kulluk": 0,
-   "Aile, Çocuk ve Nesil": 1,
-   "Kandiller, Muharrem ve Mübarek Geceler": 1,
-   "Vatan, Millet ve Tarih": 0,
-   "Ekonomik Hayat: Kazanç, Zekat ve İsraf": 0,
-   "Sabır, Tevekkül ve Manevi Olgunluk": 1,
-   "İslam Coğrafyası ve Küresel Meseleler": 0,
-   "Afet, Kriz ve Sağlık": 0,
-   "Peygamberimiz ve Ashab": 3,
-   "Eğitim, Teknoloji, Çevre ve Toplumsal Değişim": 0,
-   "Kur'an-ı Kerim": 0
-  },
-  {
    "keyword": "paylaşma",
    "total": 20,
    "Toplumsal Dayanışma, Merhamet ve Kardeşlik": 3,
@@ -5150,6 +5150,25 @@
    "Vatan, Millet ve Tarih": 0,
    "Ekonomik Hayat: Kazanç, Zekat ve İsraf": 0,
    "Sabır, Tevekkül ve Manevi Olgunluk": 3,
+   "İslam Coğrafyası ve Küresel Meseleler": 0,
+   "Afet, Kriz ve Sağlık": 0,
+   "Peygamberimiz ve Ashab": 0,
+   "Eğitim, Teknoloji, Çevre ve Toplumsal Değişim": 0,
+   "Kur'an-ı Kerim": 0
+  },
+  {
+   "keyword": "tövbe",
+   "total": 19,
+   "Toplumsal Dayanışma, Merhamet ve Kardeşlik": 0,
+   "İman, Tevhid ve Ahiret": 3,
+   "Ramazan, Oruç ve Bayramlar": 0,
+   "Ahlak, Erdem ve Söz": 0,
+   "İbadet ve Kulluk": 0,
+   "Aile, Çocuk ve Nesil": 0,
+   "Kandiller, Muharrem ve Mübarek Geceler": 12,
+   "Vatan, Millet ve Tarih": 0,
+   "Ekonomik Hayat: Kazanç, Zekat ve İsraf": 0,
+   "Sabır, Tevekkül ve Manevi Olgunluk": 4,
    "İslam Coğrafyası ve Küresel Meseleler": 0,
    "Afet, Kriz ve Sağlık": 0,
    "Peygamberimiz ve Ashab": 0,
@@ -5195,25 +5214,6 @@
    "Kur'an-ı Kerim": 1
   },
   {
-   "keyword": "tövbe",
-   "total": 18,
-   "Toplumsal Dayanışma, Merhamet ve Kardeşlik": 0,
-   "İman, Tevhid ve Ahiret": 3,
-   "Ramazan, Oruç ve Bayramlar": 0,
-   "Ahlak, Erdem ve Söz": 0,
-   "İbadet ve Kulluk": 0,
-   "Aile, Çocuk ve Nesil": 0,
-   "Kandiller, Muharrem ve Mübarek Geceler": 11,
-   "Vatan, Millet ve Tarih": 0,
-   "Ekonomik Hayat: Kazanç, Zekat ve İsraf": 0,
-   "Sabır, Tevekkül ve Manevi Olgunluk": 4,
-   "İslam Coğrafyası ve Küresel Meseleler": 0,
-   "Afet, Kriz ve Sağlık": 0,
-   "Peygamberimiz ve Ashab": 0,
-   "Eğitim, Teknoloji, Çevre ve Toplumsal Değişim": 0,
-   "Kur'an-ı Kerim": 0
-  },
-  {
    "keyword": "oruç",
    "total": 18,
    "Toplumsal Dayanışma, Merhamet ve Kardeşlik": 0,
@@ -5247,6 +5247,25 @@
    "Sabır, Tevekkül ve Manevi Olgunluk": 0,
    "İslam Coğrafyası ve Küresel Meseleler": 0,
    "Afet, Kriz ve Sağlık": 0,
+   "Peygamberimiz ve Ashab": 0,
+   "Eğitim, Teknoloji, Çevre ve Toplumsal Değişim": 0,
+   "Kur'an-ı Kerim": 0
+  },
+  {
+   "keyword": "üç aylar",
+   "total": 18,
+   "Toplumsal Dayanışma, Merhamet ve Kardeşlik": 0,
+   "İman, Tevhid ve Ahiret": 1,
+   "Ramazan, Oruç ve Bayramlar": 0,
+   "Ahlak, Erdem ve Söz": 0,
+   "İbadet ve Kulluk": 1,
+   "Aile, Çocuk ve Nesil": 0,
+   "Kandiller, Muharrem ve Mübarek Geceler": 12,
+   "Vatan, Millet ve Tarih": 1,
+   "Ekonomik Hayat: Kazanç, Zekat ve İsraf": 0,
+   "Sabır, Tevekkül ve Manevi Olgunluk": 2,
+   "İslam Coğrafyası ve Küresel Meseleler": 0,
+   "Afet, Kriz ve Sağlık": 1,
    "Peygamberimiz ve Ashab": 0,
    "Eğitim, Teknoloji, Çevre ve Toplumsal Değişim": 0,
    "Kur'an-ı Kerim": 0
@@ -5304,25 +5323,6 @@
    "Sabır, Tevekkül ve Manevi Olgunluk": 0,
    "İslam Coğrafyası ve Küresel Meseleler": 0,
    "Afet, Kriz ve Sağlık": 0,
-   "Peygamberimiz ve Ashab": 0,
-   "Eğitim, Teknoloji, Çevre ve Toplumsal Değişim": 0,
-   "Kur'an-ı Kerim": 0
-  },
-  {
-   "keyword": "üç aylar",
-   "total": 17,
-   "Toplumsal Dayanışma, Merhamet ve Kardeşlik": 0,
-   "İman, Tevhid ve Ahiret": 1,
-   "Ramazan, Oruç ve Bayramlar": 0,
-   "Ahlak, Erdem ve Söz": 0,
-   "İbadet ve Kulluk": 1,
-   "Aile, Çocuk ve Nesil": 0,
-   "Kandiller, Muharrem ve Mübarek Geceler": 11,
-   "Vatan, Millet ve Tarih": 1,
-   "Ekonomik Hayat: Kazanç, Zekat ve İsraf": 0,
-   "Sabır, Tevekkül ve Manevi Olgunluk": 2,
-   "İslam Coğrafyası ve Küresel Meseleler": 0,
-   "Afet, Kriz ve Sağlık": 1,
    "Peygamberimiz ve Ashab": 0,
    "Eğitim, Teknoloji, Çevre ve Toplumsal Değişim": 0,
    "Kur'an-ı Kerim": 0
@@ -5561,6 +5561,10 @@
    "count": 22
   },
   {
+   "keyword": "güzel ahlak",
+   "count": 22
+  },
+  {
    "keyword": "vatan sevgisi",
    "count": 21
   },
@@ -5577,16 +5581,16 @@
    "count": 21
   },
   {
-   "keyword": "güzel ahlak",
-   "count": 21
-  },
-  {
    "keyword": "paylaşma",
    "count": 20
   },
   {
    "keyword": "kulluk",
    "count": 20
+  },
+  {
+   "keyword": "tövbe",
+   "count": 19
   },
   {
    "keyword": "tevekkül",
@@ -5597,15 +5601,15 @@
    "count": 19
   },
   {
-   "keyword": "tövbe",
-   "count": 18
-  },
-  {
    "keyword": "oruç",
    "count": 18
   },
   {
    "keyword": "tevhid",
+   "count": 18
+  },
+  {
+   "keyword": "üç aylar",
    "count": 18
   },
   {
@@ -5618,10 +5622,6 @@
   },
   {
    "keyword": "birlik ve beraberlik",
-   "count": 17
-  },
-  {
-   "keyword": "üç aylar",
    "count": 17
   },
   {
@@ -5741,13 +5741,13 @@
    "count": 10
   }
  ],
- "total_hutbe": 730,
- "total_citations": 1573,
- "total_ayet": 702,
- "total_hadis": 851,
+ "total_hutbe": 731,
+ "total_citations": 1576,
+ "total_ayet": 704,
+ "total_hadis": 852,
  "total_sahabe_isim": 20,
- "total_keywords": 1714,
- "total_keyword_mentions": 4100,
+ "total_keywords": 1716,
+ "total_keyword_mentions": 4105,
  "year_min": 2011,
  "year_max": 2026,
  "top_category": "İman, Tevhid ve Ahiret"
