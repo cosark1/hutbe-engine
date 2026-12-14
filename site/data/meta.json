@@ -24,7 +24,7 @@
    69,
    64,
    59,
-   58,
+   59,
    57,
    46,
    41,
@@ -334,7 +334,7 @@
     4,
     5,
     4,
-    3,
+    4,
     8,
     4,
     1,
@@ -4561,12 +4561,12 @@
    "count": 14
   },
   {
-   "name": "Enbiya",
+   "name": "İnşirah",
    "count": 14
   },
   {
-   "name": "İnşirah",
-   "count": 13
+   "name": "Enbiya",
+   "count": 14
   },
   {
    "name": "Kehf",
@@ -4678,7 +4678,7 @@
  "top_hadis_kaynak": [
   {
    "name": "Tirmizî",
-   "count": 223
+   "count": 224
   },
   {
    "name": "Buhârî",
@@ -5681,6 +5681,10 @@
    "count": 12
   },
   {
+   "keyword": "muhasebe",
+   "count": 12
+  },
+  {
    "keyword": "mağfiret",
    "count": 12
   },
@@ -5721,10 +5725,6 @@
    "count": 11
   },
   {
-   "keyword": "muhasebe",
-   "count": 11
-  },
-  {
    "keyword": "mevlid-i nebi",
    "count": 11
   },
@@ -5741,13 +5741,13 @@
    "count": 10
   }
  ],
- "total_hutbe": 731,
- "total_citations": 1576,
- "total_ayet": 704,
- "total_hadis": 852,
+ "total_hutbe": 732,
+ "total_citations": 1579,
+ "total_ayet": 706,
+ "total_hadis": 853,
  "total_sahabe_isim": 20,
- "total_keywords": 1716,
- "total_keyword_mentions": 4105,
+ "total_keywords": 1719,
+ "total_keyword_mentions": 4110,
  "year_min": 2011,
  "year_max": 2026,
  "top_category": "İman, Tevhid ve Ahiret"
