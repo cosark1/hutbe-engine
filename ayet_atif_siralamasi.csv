@@ -8,6 +8,8 @@ En'am,162,8
 Zümer,9,7
 Nisa,93,7
 Bakara,195,7
+İsra,36,7
+Hadid,4,7
 İnşirah,5,7
 Al-i İmran,92,7
 Bakara,286,6
@@ -16,8 +18,6 @@ Necm,39,6
 Tahrim,6,6
 Bakara,187,6
 İsra,70,6
-İsra,36,6
-Hadid,4,6
 Enbiya,92,6
 Rum,41,6
 Bakara,183,5
@@ -56,6 +56,7 @@ Tevbe,111,4
 Furkan,74,4
 Hucurat,12,4
 Zilzal,7,4
+Hucurat,6,4
 Hud,112,4
 Kaf,18,4
 Al-i İmran,104,4
@@ -86,7 +87,6 @@ Mü'minun,1,3
 Al-i İmran,134,3
 İnşirah,1,3
 Ahzab,45,3
-Hucurat,6,3
 İsra,81,3
 Al-i İmran,161,3
 Yasin,65,3

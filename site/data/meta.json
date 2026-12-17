@@ -21,7 +21,7 @@
    75,
    76,
    74,
-   69,
+   70,
    64,
    59,
    59,
@@ -331,7 +331,7 @@
     4,
     3,
     5,
-    4,
+    5,
     5,
     4,
     4,
@@ -4526,7 +4526,7 @@
   },
   {
    "name": "İsra",
-   "count": 34
+   "count": 35
   },
   {
    "name": "Nisa",
@@ -4534,7 +4534,7 @@
   },
   {
    "name": "Hucurat",
-   "count": 22
+   "count": 23
   },
   {
    "name": "Tevbe",
@@ -4620,6 +4620,16 @@
    "quote": "Allah yolunda infak edin. Kendi ellerinizle kendinizi tehlikeye atmayın. İyilik edin, kuşkusuz Allah iyilik edenleri sever."
   },
   {
+   "label": "İsra 36",
+   "count": 7,
+   "quote": "Hakkında kesin bilgi sahibi olmadığın şeyin peşine düşme. Çünkü kulak, göz ve kalp, bunların hepsi ondan sorumludur"
+  },
+  {
+   "label": "Hadid 4",
+   "count": 7,
+   "quote": "Her nerede olursanız olun Allah sizinledir. Her ne yaparsanız Allah onu görendir."
+  },
+  {
    "label": "İnşirah 5",
    "count": 7,
    "quote": "Şüphesiz her zorlukla beraber bir kolaylık vardır."
@@ -4660,16 +4670,6 @@
    "quote": "Andolsun, biz insanoğlunu şerefli kıldık. Onları karada ve denizde taşıdık. Kendilerini en güzel ve temiz şeylerden rızıklandırdık ve onları yarattıklarımızın birçoğundan üstün kıldık."
   },
   {
-   "label": "İsra 36",
-   "count": 6,
-   "quote": "Hakkında kesin bilgi sahibi olmadığın şeyin peşine düşme. Çünkü kulak, göz ve kalp, bunların hepsi ondan sorumludur"
-  },
-  {
-   "label": "Hadid 4",
-   "count": 6,
-   "quote": "Her nerede olursanız olun Allah sizinledir. Her ne yaparsanız Allah onu görendir."
-  },
-  {
    "label": "Enbiya 92",
    "count": 6,
    "quote": "Doğrusu sizin ümmetiniz, bir tek ümmettir. Ben de sizin Rabbinizim. Öyleyse bana ibadet ediniz."
@@ -4694,7 +4694,7 @@
   },
   {
    "name": "Ebû Dâvûd",
-   "count": 67
+   "count": 68
   },
   {
    "name": "Ahmed b. Hanbel",
@@ -5741,13 +5741,13 @@
    "count": 10
   }
  ],
- "total_hutbe": 732,
- "total_citations": 1579,
- "total_ayet": 706,
- "total_hadis": 853,
+ "total_hutbe": 733,
+ "total_citations": 1583,
+ "total_ayet": 709,
+ "total_hadis": 854,
  "total_sahabe_isim": 20,
- "total_keywords": 1719,
- "total_keyword_mentions": 4110,
+ "total_keywords": 1722,
+ "total_keyword_mentions": 4115,
  "year_min": 2011,
  "year_max": 2026,
  "top_category": "İman, Tevhid ve Ahiret"
