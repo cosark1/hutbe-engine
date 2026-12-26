@@ -27,7 +27,7 @@
    59,
    57,
    46,
-   41,
+   42,
    25,
    23,
    25,
@@ -337,7 +337,7 @@
     4,
     8,
     4,
-    1,
+    2,
     1,
     1,
     2,
@@ -4678,7 +4678,7 @@
  "top_hadis_kaynak": [
   {
    "name": "Tirmizî",
-   "count": 224
+   "count": 225
   },
   {
    "name": "Buhârî",
@@ -5442,6 +5442,25 @@
    "Kur'an-ı Kerim": 0
   },
   {
+   "keyword": "muhasebe",
+   "total": 13,
+   "Toplumsal Dayanışma, Merhamet ve Kardeşlik": 0,
+   "İman, Tevhid ve Ahiret": 0,
+   "Ramazan, Oruç ve Bayramlar": 1,
+   "Ahlak, Erdem ve Söz": 0,
+   "İbadet ve Kulluk": 1,
+   "Aile, Çocuk ve Nesil": 0,
+   "Kandiller, Muharrem ve Mübarek Geceler": 3,
+   "Vatan, Millet ve Tarih": 1,
+   "Ekonomik Hayat: Kazanç, Zekat ve İsraf": 0,
+   "Sabır, Tevekkül ve Manevi Olgunluk": 7,
+   "İslam Coğrafyası ve Küresel Meseleler": 0,
+   "Afet, Kriz ve Sağlık": 0,
+   "Peygamberimiz ve Ashab": 0,
+   "Eğitim, Teknoloji, Çevre ve Toplumsal Değişim": 0,
+   "Kur'an-ı Kerim": 0
+  },
+  {
    "keyword": "hicret",
    "total": 13,
    "Toplumsal Dayanışma, Merhamet ve Kardeşlik": 2,
@@ -5473,25 +5492,6 @@
    "Vatan, Millet ve Tarih": 0,
    "Ekonomik Hayat: Kazanç, Zekat ve İsraf": 2,
    "Sabır, Tevekkül ve Manevi Olgunluk": 0,
-   "İslam Coğrafyası ve Küresel Meseleler": 0,
-   "Afet, Kriz ve Sağlık": 0,
-   "Peygamberimiz ve Ashab": 0,
-   "Eğitim, Teknoloji, Çevre ve Toplumsal Değişim": 0,
-   "Kur'an-ı Kerim": 0
-  },
-  {
-   "keyword": "ahiret",
-   "total": 13,
-   "Toplumsal Dayanışma, Merhamet ve Kardeşlik": 0,
-   "İman, Tevhid ve Ahiret": 9,
-   "Ramazan, Oruç ve Bayramlar": 0,
-   "Ahlak, Erdem ve Söz": 0,
-   "İbadet ve Kulluk": 1,
-   "Aile, Çocuk ve Nesil": 0,
-   "Kandiller, Muharrem ve Mübarek Geceler": 0,
-   "Vatan, Millet ve Tarih": 1,
-   "Ekonomik Hayat: Kazanç, Zekat ve İsraf": 0,
-   "Sabır, Tevekkül ve Manevi Olgunluk": 2,
    "İslam Coğrafyası ve Küresel Meseleler": 0,
    "Afet, Kriz ve Sağlık": 0,
    "Peygamberimiz ve Ashab": 0,
@@ -5649,6 +5649,10 @@
    "count": 14
   },
   {
+   "keyword": "muhasebe",
+   "count": 13
+  },
+  {
    "keyword": "hicret",
    "count": 13
   },
@@ -5678,10 +5682,6 @@
   },
   {
    "keyword": "milli birlik",
-   "count": 12
-  },
-  {
-   "keyword": "muhasebe",
    "count": 12
   },
   {
@@ -5741,13 +5741,13 @@
    "count": 10
   }
  ],
- "total_hutbe": 733,
- "total_citations": 1583,
- "total_ayet": 709,
- "total_hadis": 854,
+ "total_hutbe": 734,
+ "total_citations": 1585,
+ "total_ayet": 710,
+ "total_hadis": 855,
  "total_sahabe_isim": 20,
- "total_keywords": 1722,
- "total_keyword_mentions": 4115,
+ "total_keywords": 1723,
+ "total_keyword_mentions": 4120,
  "year_min": 2011,
  "year_max": 2026,
  "top_category": "İman, Tevhid ve Ahiret"
