@@ -19,7 +19,7 @@
   ],
   "values": [
    75,
-   76,
+   77,
    74,
    70,
    64,
@@ -52,7 +52,8 @@
    2023,
    2024,
    2025,
-   2026
+   2026,
+   2027
   ],
   "categories": [
    "Toplumsal Dayanışma, Merhamet ve Kardeşlik",
@@ -343,6 +344,23 @@
     2,
     2,
     2
+   ],
+   [
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
    ]
   ]
  },
@@ -4678,7 +4696,7 @@
  "top_hadis_kaynak": [
   {
    "name": "Tirmizî",
-   "count": 225
+   "count": 226
   },
   {
    "name": "Buhârî",
@@ -5741,14 +5759,14 @@
    "count": 10
   }
  ],
- "total_hutbe": 734,
- "total_citations": 1585,
- "total_ayet": 710,
- "total_hadis": 855,
+ "total_hutbe": 735,
+ "total_citations": 1587,
+ "total_ayet": 711,
+ "total_hadis": 856,
  "total_sahabe_isim": 20,
- "total_keywords": 1723,
- "total_keyword_mentions": 4120,
+ "total_keywords": 1726,
+ "total_keyword_mentions": 4125,
  "year_min": 2011,
- "year_max": 2026,
+ "year_max": 2027,
  "top_category": "İman, Tevhid ve Ahiret"
 }
